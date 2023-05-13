@@ -21,15 +21,15 @@ En esta pagina están los links asociados a los puntos del paso a paso de la con
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F8%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 9. Review de la creación de la user pool de **Cognito**
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F9%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-9.1 User pool creada
+- 9.1 User pool creada
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F9%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 10. Configuración de los id de la user Pool
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F10%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-10.1. Push al repo del cambio en la configuración
+- 10.1. Push al repo del cambio en la configuración
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F10%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 11. Verificación satisfactoria del correo existente en la APP
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F11%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-11.1 Correo autenticado dentro de la user Pool
+- 11.1 Correo autenticado dentro de la user Pool
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F11%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 11.2 Inicio de sesión exitoso, con el token generado
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F11%2E2%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano 
@@ -39,9 +39,9 @@ En esta pagina están los links asociados a los puntos del paso a paso de la con
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F13%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 14. Creación del Rol de **IAM** para **Lambda**
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F14%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-14.1 Creación de la **inline policy**
+- 14.1 Creación de la **inline policy**
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F14%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-14.2 Rol de **IAM** para **Lambda** con las 2 políticas 
+- 14.2 Rol de **IAM** para **Lambda** con las 2 políticas 
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F14%2E2%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 15. Funcion **Lambda** creada 
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F15%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
@@ -49,13 +49,13 @@ En esta pagina están los links asociados a los puntos del paso a paso de la con
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F16%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 17. Creación del evento de prueba
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F17%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-17.1 Resultado del evento de prueba
+- 17.1 Resultado del evento de prueba
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F17%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 20. Creación del **Authorizer**
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F20%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-20.1 Lugar de obtención del source token para el **Authorizer** 
+- 20.1 Lugar de obtención del source token para el **Authorizer** 
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F20%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-20.2 Prueba del **Authorizar**
+- 20.2 Prueba del **Authorizar**
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F20%2E2%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 21. Asociación del **Authorizer** al method request de la API
 -  https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F21%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
@@ -63,10 +63,10 @@ En esta pagina están los links asociados a los puntos del paso a paso de la con
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F22%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 23. Modificación del archivo de configuración, con la URL de nuestra API
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F23%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-23.1 Push al repo, adición de la URL  de la API
+- 23.1 Push al repo, adición de la URL  de la API
 24. Actualización de ArcGis en el archivo de la pagina
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F24%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 25. Loggin en Arcgis
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F25%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-25.1 Visualización de la web y solicitud de unicornio exitosa
+- 25.1 Visualización de la web y solicitud de unicornio exitosa
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?sortField=LinkFilename&isAscending=true&login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F25%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano  
