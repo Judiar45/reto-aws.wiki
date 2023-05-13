@@ -31,7 +31,7 @@ En esta pagina están los links asociados a los puntos del paso a paso de la con
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F11%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 - 11.1 Correo autenticado dentro de la user Pool
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F11%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-11.2 Inicio de sesión exitoso, con el token generado
+- 11.2 Inicio de sesión exitoso, con el token generado
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F11%2E2%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano 
 12. Correo no verificado con el mensaje de error
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F12%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
@@ -64,6 +64,7 @@ En esta pagina están los links asociados a los puntos del paso a paso de la con
 23. Modificación del archivo de configuración, con la URL de nuestra API
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F23%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 - 23.1 Push al repo, adición de la URL  de la API
+- https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?sortField=LinkFilename&isAscending=true&login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F23%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 24. Actualización de ArcGis en el archivo de la pagina
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F24%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 25. Loggin en Arcgis
