@@ -19,4 +19,16 @@ En esta pagina están los links asociados a los puntos del paso a paso de la con
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F7%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 8. Credenciales **AWS SES**
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F8%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
-9. 
+9. Review de la creación de la user pool de **Cognito**
+- https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F9%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
+9.1 User pool creada
+- https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F9%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
+10. Configuración de los id de la user Pool
+- https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F10%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
+10.1. Push al repo del cambio en la configuración
+- https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F10%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
+11. Verificación satisfactoria del correo existente en la APP
+- https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F11%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
+12. Correo no verificado con el mensaje de error
+- https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F12%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
+13. 
