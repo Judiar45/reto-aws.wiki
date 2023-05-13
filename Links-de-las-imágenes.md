@@ -13,3 +13,10 @@ En esta pagina están los links asociados a los puntos del paso a paso de la con
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan_arbelaez_xpertgroup_co%2FDocuments%2FReto-AWS-Juan-Diego-Arbelaez-Heano%2F5%2Ejpg&parent=%2Fpersonal%2Fjuan_arbelaez_xpertgroup_co%2FDocuments%2FReto-AWS-Juan-Diego-Arbelaez-Heano
 6. Despliegue completado en **Amplify**
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F6%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
+7. Cambio de nombre de la web desde editor de texto nano 
+- https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F7%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
+7.1. Visualización de la pagina funcional con el cambio de nombre
+- https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F7%2E1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
+8. Credenciales **AWS SES**
+- https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F8%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
+9. 
