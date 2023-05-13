@@ -1,6 +1,6 @@
 En esta pagina están los links asociados a los puntos del paso a paso de la construcción de la app, cada punto tiene al menos una imagen asociada, y poseerán la siguiente nomenclatura: el numero de la instrucción, una breve descripción y el link (1. breve descripción - link de la imagen), y las que posean más de uno tendrán un subnivel
 1. Repositorio **CodeCommit**
-- https://xpertgroup1-my.sharepoint.com/:i:/r/personal/juan_arbelaez_xpertgroup_co/Documents/Reto-AWS-Juan-Diego-Arbelaez-Heano/[1.jpg](https://xpertgroup1-my.sharepoint.com/:i:/r/personal/juan_arbelaez_xpertgroup_co/Documents/Reto-AWS-Juan-Diego-Arbelaez-Heano/1.jpg?csf=1&web=1&e=5JmLwY)?csf=1&web=1&e=5JmLwY
+- https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?sortField=LinkFilename&isAscending=true&login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F1%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 2. Credenciales **CodeCommit**
 - https://xpertgroup1-my.sharepoint.com/personal/juan_arbelaez_xpertgroup_co//_layouts/15/onedrive.aspx?login_hint=juan%2Earbelaez%40xpertgroup%2Eco&id=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano%2F2%2Ejpg&parent=%2Fpersonal%2Fjuan%5Farbelaez%5Fxpertgroup%5Fco%2FDocuments%2FReto%2DAWS%2DJuan%2DDiego%2DArbelaez%2DHeano
 3. Clone and push al repo de **CodeCommite**
