@@ -25,6 +25,14 @@ Para ensamblar la mini app **"WildRydes"** se siguieron los siguientes pasos:
 12. En caso de que el usuario no este registrado emitirá un error de "Excepción no autorizado"
 13. Crear una **tabla de DynamoDB** en la cual solo se configurara la partition key
 14. Crar un **rol de IAM** que constara de 2 políticas: una "adjunta", cuyo nombre es **AWSLambdaBasicExecutionRole** que permite **Lambda** crear un grupo de registros en **CloudWatch** y la otra "in line" que le permitirá guardar registros en la **tabla de DynamoDB**
-15. Crear una **función de Lambda** de tipo **ApiRest** con **Runtime node.JS 16.x, a la cual se le asignara el **Rol de IAM** previamente creado
-16. Insertar dentro de la API el código
- 
+15. Crear una **función de Lambda**  con **Runtime node.JS 16.x, a la cual se le asignara el **Rol de IAM** previamente creado
+16. Insertar dentro de la **función Lambda** el código proporcionado por el tutorial y desplegarlo
+17. Probar la funcionalidad del código mediante la creación de un **evento de prueba**, guardarlo y ejecutarlo. Debe retornar un **JSON** con un código de estado 201 y en body la construcción de un registro para la **tabla de DynamoDB** 
+18. Crear una **API** haciendo uso del servicio **API Getaway** de tipo ApiRest y punto de enlace final Edge optimized, que le permitira a la Api propagarse a nivel global mediante la red de **CloudFront** 
+19. Crear un recurso dentro de la API.
+20. Crear un **Authorizer** en la API de tipo **Cognito**, seleccionar la región y la user pool previamente creada, y la fuente del token configurada en el proyecto. Probarlo con el token generado en el inicio de sesión del paso 11 
+21. Crear un método dentro del recurso de tipo **POST**, seleccionar **Lambda** para el tipo de integración y posteriormente la **Función Lambda** previamente creada. Asociar el **Authorizer** a la solicitud del metodo y crear la cabecera
+22. Desplegar la API mediante un nueva etapa de implementación, esto dará como resultado la URL de nuestra API
+23. Agregar la URL de nuestra API al archivo de configuración de nuestro Front-end, subir el cambio al repo
+24. Actualizar la versión del ArcGIS dentro del documento en el proyecto, subir el cambio al repo
+25. Probar la Funcionalidad de la app, haciendo loggin, donde nos cargara un mapa y podremos solicitar un unicornio
